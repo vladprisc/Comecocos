@@ -73,11 +73,12 @@ public class Partida {
 		System.out.println("Introduce W/A/S/D para moverte o cualquier otra tecla si quieres salir.");
 		char tecla = ScannerTecla.next().toCharArray()[0];
 		ScannerTecla.nextLine();
-		if tecla > ;
-		System.out.println("Introduce una única opción, por favor.")
+		if (tecla.length > 1) {
+		System.out.println("Introduce una única opción, por favor.");
 		tvalida = false;
+		}
 		else {
-			tvalida = true
+			tvalida = true;
 		};
 		}
 		return tecla;
